@@ -11,7 +11,7 @@ openai==1.6.1
 anthropic==0.75.0
 
 # Vector Database & Embeddings
-langchain==0.0.352
+langchain==1.1.2
 langchain-openai==0.0.2
 
 # Redis
